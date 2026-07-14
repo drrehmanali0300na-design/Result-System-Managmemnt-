@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Institute| Student Management</title>
+
+<link rel="stylesheet" href="design.css">
+
+</head>
+
+
+<body>
+
+
+<div class="app">
+
+
+<!-- Header -->
+
+<header class="topbar">
+
+
+<div class="logo">
+
+<h1>AI Institute</h1>
+
+<span>Student Result Management System</span>
+
+</div>
+
+
+
+<div class="status">
+
+<p>Academic Portal</p>
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+
+<h2>Student Result Calculator</h2>
+
+<p>
+Manage student marks, and calculate grades and save academic records.
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- Student Information -->
+
+
+<section class="card">
+
+
+<h3>Student Information</h3>
+
+
+<div class="form-grid">
+
+
+
+<div class="field">
+
+<label>Student Name</label>
+
+<input 
+type="text"
+id="name"
+placeholder="Enter student name"
+>
+
+
+</div>
+
+
+
+
+<div class="field">
+
+<label>Roll Number</label>
+
+<input
+type="number"
+id="roll"
+placeholder="Enter roll number"
+>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<h3 class="subject-title">
+Subject Marks
+</h3>
+
+
+
+
+
+<div class="subjects">
+
+
+
+<div class="subject-card">
+
+<label>English</label>
+
+<input 
+type="number"
+id="sub1"
+placeholder="Marks"
+max="100"
+>
+</div>
+
+
+
+
+
+<div class="subject-card">
+
+<label>Mathematics</label>
+
+<input 
+type="number"
+id="sub2"
+placeholder="Marks"
+max="100"
+>
+
+</div>
+
+
+
+
+
+
+<div class="subject-card">
+
+<label>Physics</label>
+
+<input 
+type="number"
+id="sub3"
+placeholder="Marks"
+max="100"
+>
+
+</div>
+
+
+
+
+
+
+
+<div class="subject-card">
+
+<label>Computer</label>
+
+<input 
+type="number"
+id="sub4"
+placeholder="Marks"
+max="100"
+>
+
+</div>
+
+
+
+
+
+
+
+<div class="subject-card">
+
+<label>Chemistry</label>
+
+<input 
+type="number"
+id="sub5"
+placeholder="Marks"
+max="100">
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<button class="primary-btn" onclick="calculateResult()">
+
+Generate Result
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- Result Summary -->
+
+
+<section class="card result-area">
+
+
+<div class="result-header">
+
+
+<h3>Result Summary</h3>
+
+
+
+<button class="clear-current" onclick="clearCurrentResult()">
+
+Clear
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+<div id="result">
+
+
+<p>
+Student result will appear here.
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="actions">
+
+
+<button onclick="printResult()">
+
+Print Result
+
+</button>
+
+
+
+
+<button onclick="clearRecords()">
+
+Delete Records
+
+</button>
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- Student Records -->
+
+
+<section class="card">
+
+
+<div class="record-header">
+
+
+<h3>Student Records</h3>
+
+
+
+<input
+
+type="text"
+
+id="search"
+
+placeholder="Search Roll Number"
+
+onkeyup="searchStudent()"
+
+>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="table-box">
+
+
+<table>
+
+
+
+<thead>
+
+
+<tr>
+
+<th>Name</th>
+
+<th>Roll</th>
+
+<th>Total</th>
+
+<th>Percentage</th>
+
+<th>Grade</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+
+
+<tbody id="records">
+
+
+</tbody>
+
+
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<footer>
+
+
+<p>
+
+© 2026 AI_InstituteSystem | Built with HTML CSS JavaScript
+
+</p>
+
+
+</footer>
+
+
+
+
+</div>
+
+
+
+
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>
